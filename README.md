@@ -1,10 +1,16 @@
 # atlas-006-ddsp-vst
 
-Google Magenta realtime DDSP neural synthesizer & effect
+**Harmonic breath** · Blend pitched harmonics with breath noise.
+
+![Atlas 006 Harmonic breath CLAP editor with Tilt, Hiss, Motion and Color controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [magenta/ddsp-vst](https://github.com/magenta/ddsp-vst) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Google Magenta realtime DDSP neural synthesizer & effect
 
 ## Download (Linux & macOS CLAP)
 
